@@ -17,15 +17,13 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-👋 Hello, I am Qingyuan Cai.
+# About Me
 
-I am a second year Ph.D. student at Beijing Normal University.
+👋 Hello, I am Qingyuan Cai. I am a second year Ph.D. student at Beijing Normal University. I was fortunate to be mentored by [Yongzhen Huang](https://scholar.google.com/citations?user=OH7-k7oAAAAJ&hl=zh-CN&oi=ao) and [Saihui Hou](https://scholar.google.com/citations?user=6gnHaLcAAAAJ&hl=zh-CN&oi=ao). I'm also currently working as an intern at [Robotera](https://www.robotera.com/en/#/home), focusing on Egocentric Videos Pretraining for VLA models.
+
+More broadly, my research spans Human Pose Estimation, Embodied AI, Video Understanding and Biometrics.
 
 <span class='anchor' id='research'></span>
-
-# 🔬 Research Interests
-- **Computer Vision:** 3D Human Pose Estimation, Biometrics, Video Understanding, Diffusion Models
-- **Embodied AI** 
 
 <span class='anchor' id='news'></span>
 
