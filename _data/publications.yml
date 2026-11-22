@@ -1,5 +1,11 @@
 main:
 
+  - title: "EXE: Egocentric Cross-Embodiment Pretraining via Factorized Latent Actions for VLA Models"
+    authors: <strong>Qingyuan Cai</strong>, Bo Zhang, Yongzhen Huang, Jianyu Chen
+    conference_short: arXiv
+    conference: arXiv 2610.33685, Preprint, 2026.
+    pdf: https://arxiv.org/abs/2610.33685
+
   - title: "BarbieGait: An Identity-Consistent Synthetic Human Dataset with Versatile Cloth-Changing for Gait Recognition"
     authors: <strong>Qingyuan Cai</strong>, Saihui Hou, Xuecai Hu, Yongzhen Huang
     conference_short: CVPR
