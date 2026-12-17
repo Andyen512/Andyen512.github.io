@@ -28,6 +28,7 @@ More broadly, my research spans Human Pose Estimation, Embodied AI, Video Unders
 <span class='anchor' id='news'></span>
 
 # 🔥 News
+- **[Dec. 2026]** 🎉 One paper has been accepted to ICLR 2027.
 - **[Mar. 2026]** 🎉 One paper accepted by ICME 2026.
 - **[Feb. 2026]** 🎉🎉 Two papers accepted by CVPR 2026.
 - **[Dec. 2025]** A Unified Open-source 3D Human Pose Estimation framework released on arXiv.
